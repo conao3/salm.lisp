@@ -1,8 +1,8 @@
 #+author: Naoya Yamashita
 
-#+html: <p align="center"><img src="docs/assets/banner.png" alt="salm.lisp: A framework for building serverless apps with Lisp" width="880"></p>
+#+html: <p align="center"><img src="docs/assets/banner.png" alt="salm.lisp: Planned framework for serverless apps in Lisp, with no code yet" width="880"></p>
 
-#+html: <p align="center"><strong>A framework for building serverless apps with Lisp</strong></p>
+#+html: <p align="center"><strong>Planned framework for serverless apps in Lisp, with no code yet</strong></p>
 
 #+html: <p align="center"><a href="LICENSE"><img src="https://img.shields.io/github/license/conao3/salm.lisp" alt="License"></a> <a href="https://github.com/conao3/salm.lisp/stargazers"><img src="https://img.shields.io/github/stars/conao3/salm.lisp?style=flat" alt="GitHub stars"></a></p>
 
