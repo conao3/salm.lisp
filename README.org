@@ -1,8 +1,14 @@
-#+title: salm.lisp
 #+author: Naoya Yamashita
 
-[[https://github.com/conao3/salm.lisp/blob/master/LICENSE][https://img.shields.io/github/license/conao3/salm.lisp.svg?style=flat-square]]
-[[https://github.com/conao3/salm.lisp/releases][https://img.shields.io/github/tag/conao3/salm.lisp.svg?style=flat-square]]
+#+html: <p align="center"><img src="docs/assets/banner.png" alt="salm.lisp: A framework for building serverless apps with Lisp" width="880"></p>
+
+#+html: <p align="center"><strong>A framework for building serverless apps with Lisp</strong></p>
+
+#+html: <p align="center"><a href="LICENSE"><img src="https://img.shields.io/github/license/conao3/salm.lisp" alt="License"></a> <a href="https://github.com/conao3/salm.lisp/stargazers"><img src="https://img.shields.io/github/stars/conao3/salm.lisp?style=flat" alt="GitHub stars"></a></p>
+
+#+html: <p align="center"><a href="#overview">Overview</a> | <a href="#installation">Installation</a> | <a href="#usage">Usage</a> | <a href="#license">License</a></p>
+
+#+html: <h1>salm.lisp</h1>
 
 * Overview
 
